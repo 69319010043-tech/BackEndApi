@@ -96,6 +96,8 @@ npm run dev
 
 นำเข้าไฟล์ [`docs/postman/repair.postman_collection.json`](docs/postman/repair.postman_collection.json) ใน Postman Collection ชื่อ `Repair API` มีตัวแปร `baseUrl` ตั้งต้นเป็น `http://localhost:3000` และสคริปต์ตรวจ status, body, การสร้าง/แก้ไข/ลบ, validation, not found และการยกเลิกหลังช่างรับงาน
 
+คำตอบใบงานที่ 2 ข้อ 1–5 และสรุปผลทดสอบอยู่ที่ [`docs/worksheet-2-answers.md`](docs/worksheet-2-answers.md)
+
 เมื่อเซิร์ฟเวอร์กำลังทำงาน สามารถรัน Collection ด้วย Postman CLI:
 
 ```bash
